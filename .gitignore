@@ -1,0 +1,13 @@
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+.venv/
+__pycache__/
+*.pyc
+logs
+.idea/
+.vscode/
+Thumbs.db
+*.zip
