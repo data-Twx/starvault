@@ -1,0 +1,1 @@
+__SCHEDULE__ www-data . /etc/starvault.env && cd /srv/starvault && python -m app.updater >> /data/update.log 2>&1

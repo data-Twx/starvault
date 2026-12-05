@@ -1,0 +1,11 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+chcp 65001 >nul
+if not exist .venv\Scripts\python.exe (
+  echo Environnement absent. Lancez d'abord install.bat.
+  pause
+  exit /b 1
+)
+start "" http://localhost:8080
+.venv\Scripts\python.exe serve.py

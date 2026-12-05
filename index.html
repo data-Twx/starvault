@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09121d">
+  <meta name="description" content="StarVault, l'atlas vivant des dépôts GitHub les plus étoilés.">
+  <title>StarVault — atlas des étoiles GitHub</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <canvas id="sky" aria-label="Carte animée des dépôts populaires"></canvas>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="StarVault accueil"><span class="brand-mark">✳</span><span>STAR<span>VAULT</span></span></a>
+      <div class="meta-line" id="meta" aria-live="polite">Connexion à l'observatoire…</div>
+      <button id="themeToggle" class="icon-button" type="button" aria-label="Basculer le thème">☼</button>
+    </header>
+    <section class="hero">
+      <p class="eyebrow"><span class="signal"></span> OBSERVATOIRE OPEN SOURCE <span>·</span> MINIMUM 20K ★</p>
+      <h1>Un ciel entier.<br><em>Des idées stellaires.</em></h1>
+      <p class="intro">L'atlas vivant des dépôts GitHub qui font avancer le code — classés, filtrables et prêts à explorer.</p>
+      <div class="search-row">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Chercher un langage, une idée, un projet…" autocomplete="off"><kbd>/</kbd></label>
+        <button id="random" class="random-button" type="button"><span>✦</span> Surprends-moi</button>
+      </div>
+      <div class="filters">
+        <label><span>LANGAGE</span><select id="lang"><option value="">Tous</option></select></label>
+        <label><span>TRIER PAR</span><select id="sort"><option value="stars">Plus étoilés</option><option value="gain">Étoiles gagnées</option><option value="recent">Plus récents</option><option value="active">Récemment actifs</option><option value="name">Nom A—Z</option></select></label>
+        <label class="favorite-filter"><input id="favOnly" type="checkbox"><span>♥ Favoris</span></label>
+      </div>
+    </section>
+    <section class="shooting-section"><div class="section-kicker"><span>✦</span> SUR LE RADAR</div><div class="shooting-head"><h2>Étoiles filantes</h2><p>Les plus fortes accélérations récentes</p></div><div id="shootingList" class="shooting-list"><span class="quiet">Chargement du radar…</span></div></section>
+    <nav id="tabs" class="tabs" aria-label="Catégories"><button class="tab active" type="button" data-theme-filter="">Tout l'univers</button></nav>
+    <main>
+      <div class="results-head"><div><p class="section-kicker">CATALOGUE CÉLESTE</p><h2 id="count">Dépôts remarquables</h2></div><span class="results-caption">Sélection indépendante · données publiques GitHub</span></div>
+      <div id="grid" class="repo-grid" aria-live="polite"><div class="loading">Les télescopes se règlent…</div></div>
+      <button id="more" class="more-button" type="button" hidden>Voir plus <span>↓</span></button>
+    </main>
+    <footer><span>✳ STARVAULT</span><span>Fait pour les curieux du code.</span><span>Sources : GitHub public API</span></footer>
+  </div>
+</body>
+</html>
